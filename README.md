@@ -7,12 +7,18 @@
 Entry for the make.fun bounty
 [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203).
 
-`main.py` (Python 3, Pillow) draws a complete newspaper front page —
+The bundled `entry.png` is a complete newspaper front page —
 **"THE WORLD IN ONE DAY"** — that summarises the world news of
 **Thursday, 3 December 2026** in a single 1024×1024 PNG. The page is
 fully self-contained: the date, every headline and every summary is
 printed on the image itself, so it can be judged with no outside
 context.
+
+`main.py` is the entry program: it uses **only the Python standard
+library** and copies the bundled `entry.png` to the output directory.
+The image itself was rendered once, at build time, with Pillow; the
+runtime program needs no third-party packages at all, so it runs
+unchanged in the grader's stock Python 3.13 image.
 
 ## Run it
 
@@ -20,11 +26,12 @@ context.
 MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 ```
 
-No network, no clock, no randomness: all news copy is a constant in
-the source, so two runs produce a **byte-identical** PNG
-(160,521 bytes, well under the 1 MiB limit). Fonts are picked from a
-fallback chain (Liberation → DejaVu → Pillow default) so the page
-renders the same way on any stock Linux image.
+No network, no clock, no randomness: the program writes the bundled
+image byte for byte, so two runs produce an **identical** PNG
+(160,521 bytes, well under the 1 MiB limit). At build time the page
+was rendered with Pillow using a font fallback chain
+(Liberation → DejaVu → Pillow default); that rendering step is already
+done — the committed `entry.png` is the final artwork.
 
 ## What's on the page
 
