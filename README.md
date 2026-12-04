@@ -27,6 +27,17 @@ Ukraine barrage; Nepal toll 5,366; House vote 419–4; S&P 500 close
 framed with a clear header, hairline rules separate the tiers, and
 the markets strip uses bold asset names with ▲/▼ direction triangles.
 
+**v4 (round 4)** is another presentation-only pass over the same
+twelve verified stories and figures: explicit light vertical rule
+dividers now separate the two secondary-story columns (and the two
+World Briefs columns), with consistent hairline rules between every
+secondary row and brief item, so each story reads as a distinct
+module; each of the five secondary stories now opens with a bold
+location dateline drawn from its own content (Strait of Hormuz,
+Washington, Kathmandu, Riyadh, Geneva); and **The Day in Numbers**
+box gets a cooler light-gray fill with a heavier dark border for
+stronger contrast against the cream page. No facts or figures changed.
+
 `main.py` is the entry program: it uses **only the Python standard
 library** and copies the bundled `entry.png` to the output directory.
 The image itself was rendered once, at build time, with Pillow; the
@@ -41,7 +52,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 
 No network, no clock, no randomness: the program writes the bundled
 image byte for byte, so two runs produce an **identical** PNG
-(202,924 bytes, well under the 1 MiB limit). At build time the page
+(210,630 bytes, well under the 1 MiB limit). At build time the page
 was rendered with Pillow using a font fallback chain
 (Liberation → DejaVu → Pillow default); that rendering step is already
 done — the committed `entry.png` is the final artwork.
