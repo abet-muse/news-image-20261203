@@ -17,6 +17,16 @@ fully self-contained: the date, every headline and every summary is
 printed on the image itself, so it can be judged with no outside
 context.
 
+**v3 (round 3)** is a presentation pass over the same twelve verified
+stories and figures: the masthead sub-line now carries quantitative
+coverage metadata ("12 stories · 6 regions"); the lead gains a
+three-bullet **Key Points** block; a framed **The Day in Numbers**
+callout highlights six of the day's key figures (25 killed in the
+Ukraine barrage; Nepal toll 5,366; House vote 419–4; S&P 500 close
+7,405.98; Bitcoin −10%; WTI crude $84.32); the World Briefs block is
+framed with a clear header, hairline rules separate the tiers, and
+the markets strip uses bold asset names with ▲/▼ direction triangles.
+
 `main.py` is the entry program: it uses **only the Python standard
 library** and copies the bundled `entry.png` to the output directory.
 The image itself was rendered once, at build time, with Pillow; the
@@ -31,7 +41,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 
 No network, no clock, no randomness: the program writes the bundled
 image byte for byte, so two runs produce an **identical** PNG
-(196,366 bytes, well under the 1 MiB limit). At build time the page
+(202,924 bytes, well under the 1 MiB limit). At build time the page
 was rendered with Pillow using a font fallback chain
 (Liberation → DejaVu → Pillow default); that rendering step is already
 done — the committed `entry.png` is the final artwork.
