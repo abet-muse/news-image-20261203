@@ -9,7 +9,10 @@ Entry for the make.fun bounty
 
 The bundled `entry.png` is a complete newspaper front page —
 **"THE WORLD IN ONE DAY"** — that summarises the world news of
-**Thursday, 3 December 2026** in a single 1024×1024 PNG. The page is
+**Thursday, 3 December 2026** in a single 1024×1024 PNG. This is the
+**full-day edition** (v2): twelve stories in a three-tier hierarchy —
+one lead, five secondary stories and six world briefs — including the
+U.S. market close and the day's late developments. The page is
 fully self-contained: the date, every headline and every summary is
 printed on the image itself, so it can be judged with no outside
 context.
@@ -28,7 +31,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 
 No network, no clock, no randomness: the program writes the bundled
 image byte for byte, so two runs produce an **identical** PNG
-(160,521 bytes, well under the 1 MiB limit). At build time the page
+(196,366 bytes, well under the 1 MiB limit). At build time the page
 was rendered with Pillow using a font fallback chain
 (Liberation → DejaVu → Pillow default); that rendering step is already
 done — the committed `entry.png` is the final artwork.
@@ -45,13 +48,29 @@ done — the committed `entry.png` is the final artwork.
   Transparency Act II (House: 419–4); the bill goes to President Trump.
 - **Disaster:** Nepal's flood death toll nearly doubled to 5,366 as
   nearly 4,000 missing people were confirmed dead.
+- **Saudi Arabia:** Saudi defences intercepted a Houthi missile over
+  Riyadh, debris injuring four; another Houthi strike killed Syria's
+  navy chief and three other officers.
 - **Climate:** the WMO confirmed this year's El Niño is the strongest
   since records began in the 1950s.
 - **Technology (brief):** documents show Nvidia AI chips trained a
-  Chinese satellite's AI built to identify U.S. military targets.
+  Chinese satellite's AI built to identify U.S. military targets; CEO
+  Jensen Huang faced senators over chip smuggling.
 - **Middle East (brief):** Gadi Eisenkot's path to unseating Benjamin
   Netanyahu reopened as Bennett-faction lawmakers broke ranks.
-- **Markets strip:** Bitcoin −10%, Salesforce −10%, Snowflake +8.5%.
+- **India (brief):** the Rajya Sabha passed bills 177–65 to expand
+  the legislature and redraw the electoral map.
+- **Haiti (brief):** police and coast guard, backed by Salvadoran
+  troops, retook a power plant and coast-guard HQ in Carrefour from
+  gangs.
+- **Ethiopia (brief):** parliament approved a shift to a presidential
+  system; PM Abiy Ahmed plans to become president in April 2027.
+- **Europe (brief):** Denmark signed a declaration with France to
+  cooperate on nuclear deterrence.
+- **Markets strip (U.S. close):** S&P 500 7,405.98 +0.06%, Dow
+  51,156.87 −0.20%, Nasdaq 24,773.02 +0.34%; Bitcoin −10%,
+  Salesforce −10%, Snowflake +8.5%, WTI crude $84.32 −3.1%,
+  gold +2.2%.
 
 ## Sources (all reported on 3 December 2026)
 
@@ -64,8 +83,14 @@ done — the committed `entry.png` is the final artwork.
 - El Niño record — World Meteorological Organization / BBC News
 - Nvidia satellite chips — CNBC / AP
 - Eisenkot coalition — Reuters
+- Riyadh Houthi strike / Syria navy chief — AFP via France 24 / AP
+- India Rajya Sabha bills — world morning news roundup, 3 Dec 2026
+- Haiti Carrefour operation — UPI / Miami Herald
+- Ethiopia presidential system — Reuters
+- Denmark–France nuclear deterrence — Reuters
 - Markets snapshot — Newsquawk, *Daily US Opening News, 3rd
-  December 2026*
+  December 2026*; U.S. index closes and WTI/gold — AP closing
+  market data, 3 Dec 2026
 
 ## License
 
